@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Asmaa, From Mohamed ❤️</title>
+
+<style>
+:root {
+  --gold: #e9c48b;
+  --red: #c72750;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top, #3a1021, #09070a 65%);
+  color: #fff0eb;
+  font-family: Georgia, "Times New Roman", serif;
+  text-align: center;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+}
+
+section {
+  padding: 70px 20px;
+}
+
+h1, h2 {
+  color: var(--gold);
+}
+
+h1 {
+  font-size: clamp(35px, 8vw, 65px);
+}
+
+h2 {
+  font-size: clamp(27px, 5vw, 39px);
+}
+
+p {
+  font-size: clamp(17px, 3vw, 21px);
+  line-height: 2.1;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.flower {
+  font-size: 90px;
+  animation: float 4s infinite ease-in-out;
+  filter: drop-shadow(0 0 20px #b71a40);
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.btn {
+  border: 1px solid var(--gold);
+  border-radius: 40px;
+  background: linear-gradient(110deg, #72132e, #c82b51);
+  color: white;
+  padding: 16px 26px;
+  cursor: pointer;
+  font: inherit;
+  margin: 12px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+button:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.card {
+  background: linear-gradient(130deg, #30101c, #150a10);
+  border: 1px solid #915268;
+  border-radius: 22px;
+  padding: 25px;
+  box-shadow: 0 15px 35px #0005;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.timebox {
+  background: #32101d;
+  border: 1px solid #824055;
+  border-radius: 15px;
+  padding: 15px 3px;
+}
+
+.timebox strong {
+  display: block;
+  font-size: clamp(23px, 5vw, 37px);
+  color: var(--gold);
+}
+
+.timebox span {
+  font-size: 13px;
+}
+
+.countries {
+  font-size: clamp(40px, 8vw, 65px);
+}
+
+.letter {
+  text-align: right;
+}
+
+.roses {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+
+.rose {
+  border: 1px solid #915268;
+  border-radius: 17px;
+  background: #32111d;
+  color: white;
+  padding: 20px 8px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.rose:hover {
+  border-color: var(--gold);
+}
+
+.rose span {
+  display: block;
+  font-size: 42px;
+}
+
+.wish {
+  min-height: 60px;
+  color: var(--gold);
+}
+
+.cake {
+  width: 220px;
+  margin: 65px auto 35px;
+  position: relative;
+  padding-top: 48px;
+}
+
+.candle {
+  position: absolute;
+  top: 0;
+  left: calc(50% - 7px);
+  height: 55px;
+  width: 14px;
+  background: repeating-linear-gradient(
+    45deg,
+    white 0 9px,
+    #d82a4e 9px 17px
+  );
+}
+
+.flame {
+  position: absolute;
+  top: -27px;
+  left: -2px;
+  width: 18px;
+  height: 26px;
+  background: #ffb832;
+  box-shadow: 0 0 25px orange;
+  border-radius: 80% 0 80% 80%;
+  transform: rotate(-45deg);
+}
+
+.cake-top {
+  height: 65px;
+  background: #6c1b37;
+  border-top: 13px solid #f2d1d9;
+  border-radius: 20px 20px 8px 8px;
+}
+
+.cake-bottom {
+  height: 75px;
+  background: linear-gradient(90deg, #510d25, #a32448, #510d25);
+  border-bottom: 12px solid var(--gold);
+  border-radius: 8px 8px 25px 25px;
+}
+
+.gift {
+  width: 170px;
+  height: 140px;
+  background: #66132e;
+  border: 2px solid var(--gold);
+  border-radius: 10px;
+  margin: 30px auto;
+  position: relative;
+  transition: transform 0.4s;
+}
+
+.gift:before {
+  content: "";
+  position: absolute;
+  left: calc(50% - 13px);
+  top: 0;
+  width: 26px;
+  height: 100%;
+  background: var(--gold);
+}
+
+.gift:after {
+  content: "";
+  position: absolute;
+  left: -5%;
+  top: 25px;
+  width: 110%;
+  height: 25px;
+  background: var(--gold);
+}
+
+.gift.open {
+  transform: rotate(-6deg);
+}
+
+#musicToggle {
+  position: fixed;
+  bottom: 15px;
+  left: 15px;
+  z-index: 5;
+  background: #290d19;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+  padding: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+#effects {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 8;
+}
+
+.particle {
+  position: absolute;
+  top: -40px;
+  animation: fall linear forwards;
+}
+
+footer {
+  padding: 35px;
+  color: var(--gold);
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 500px) {
+  section {
+    padding: 50px 14px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .roses {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="loveSong" src="song.mp3" preload="auto"></audio>
+
+<div id="effects" aria-hidden="true"></div>
+
+<button id="musicToggle" type="button" aria-pressed="false">
+  ♫ تشغيل الأغنية
+</button>
+
+<main>
+
+<section class="hero">
+
+  <div class="flower">🌹</div>
+
+  <p class="gold">A Little Universe, Just For You</p>
+
+  <h1>إلى أسماء... ❤️</h1>
+
+  <p>
+    في عالم مليان بالصدف،
+    كانت معرفتك واحدة من أجمل الحاجات اللي حصلتلي.
+    <br>
+    وفي يوم ميلادك حبيت أعملك عالم صغير،
+    كل تفصيلة فيه معمولة علشانك.
+  </p>
+
+  <button class="btn" id="startBtn">
+    افتحي المفاجأة يا أسماء ❤️
+  </button>
+
+  <p class="gold">For Asmaa, From Mohamed</p>
+
+</section>
+
+<div id="story" class="hidden">
+
+<section>
+
+  <h2>اللحظة اللي بدأت فيها حكايتنا ❤️</h2>
+
+  <p class="gold">11 ديسمبر 2026 | 6:14 مساءً</p>
+
+  <div class="timer">
+
+    <div class="timebox">
+      <strong id="days">0</strong>
+      <span>يوم</span>
+    </div>
+
+    <div class="timebox">
+      <strong id="hours">0</strong>
+      <span>ساعة</span>
+    </div>
+
+    <div class="timebox">
+      <strong id="minutes">0</strong>
+      <span>دقيقة</span>
+    </div>
+
+    <div class="timebox">
+      <strong id="seconds">0</strong>
+      <span>ثانية</span>
+    </div>
+
+  </div>
+
+  <p>كل ثانية بتضيف سطر جديد لحكايتنا.</p>
+
+</section>
+
+<section>
+
+  <h2>بين مصر والمغرب 🇪🇬❤️🇲🇦</h2>
+
+  <div class="countries">🇪🇬 ❤️ 🇲🇦</div>
+
+  <div class="card">
+
+    <p>
+      يمكن بينا بلاد ومسافات،
+      ويمكن لسه ما اتقابلناش،
+      لكن في ناس بتقرب من قلوبنا بكلمة حلوة
+      وضحكة صادقة واهتمام بسيط.
+    </p>
+
+    <p>
+      وأنتِ يا أسماء بقيتِ واحدة من أجمل تفاصيل أيامي.
+      وبحلم باليوم اللي المسافة فيه ما تبقاش بينا.
+    </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>رسالة من قلبي إلى قلبك 💌</h2>
+
+  <div class="card letter">
+
+    <p class="gold">إلى أسماء،</p>
+
+    <p>
+      النهارده مش مجرد بداية سنة جديدة،
+      النهارده كمان يوم ميلاد إنسانة
+      وجودها بقى له مكان جميل في قلبي.
+    </p>
+
+    <p>
+      عارفة يا أسماء؟
+      ساعات بنقابل ناس بالصدفة،
+      ومن غير ما نحس بيبدأ وجودهم يغيّر شكل أيامنا.
+      وإنتِ كنتِ من الصدف اللي فرحت إنها حصلت.
+    </p>
+
+    <p>
+      يمكن لسه ما شفتش عيونك قدامي،
+      ولا مشينا سوا في نفس المكان،
+      لكن ده ما منعش إن كلامنا وضحكنا
+      يبقوا من الحاجات اللي بستناها.
+    </p>
+
+    <p>
+      في عيد ميلادك،
+      بتمنالك فرحة تليق بقلبك،
+      وراحة بال ما تفارقكيش،
+      وأيام حلوة تحققلك كل اللي بتتمنيه.
+    </p>
+
+    <p>
+      ونفسي السنة دي تكون بداية لحكايات أجمل،
+      وذكريات أكتر،
+      ويمكن يوم نتقابل فيه
+      ونفتكر كل المسافات دي ونبتسم.
+    </p>
+
+    <p class="gold">
+      كل سنة وإنتِ طيبة يا أسماء.
+      <br>
+      بكل الحب، محمد ❤️
+    </p>
+
+  </div>
+
+</section>
+
+<section>
+
+  <h2>سبع وردات... وسبع أمنيات 🌹</h2>
+
+  <p>كل وردة مخبية ليكي أمنية من قلبي.</p>
+
+  <div class="roses">
+
+    <button class="rose"
+      data-wish="أتمنى أشوف ضحكتك دايمًا، حتى في أصعب الأيام.">
+      <span>🌹</span>الوردة الأولى
+    </button>
+
+    <button class="rose"
+      data-wish="أتمنى ربنا يحققلك كل حلم بتخبيه في قلبك.">
+      <span>🌹</span>الوردة الثانية
+    </button>
+
+    <button class="rose"
+      data-wish="أتمنى تكون سنتك مليانة راحة وطمأنينة وسعادة.">
+      <span>🌹</span>الوردة الثالثة
+    </button>
+
+    <button class="rose"
+      data-wish="أتمنى كل يوم يجيبلك سبب جديد تبتسمي عشانه.">
+      <span>🌹</span>الوردة الرابعة
+    </button>
+
+    <button class="rose"
+      data-wish="أتمنى المسافة بين مصر والمغرب تقصر ونتقابل على خير.">
+      <span>🌹</span>الوردة الخامسة
+    </button>
+
+    <button class="rose"
+      data-wish="أتمنى أفضل سبب في ابتسامتك ولو بكلمة بسيطة.">
+      <span>🌹</span>الوردة السادسة
+    </button>
+
+    <button class="rose"
+      data-wish="أتمنى الأيام الجاية تكون أجمل لينا إحنا الاتنين.">
+      <span>🌹</span>الوردة السابعة
+    </button>
+
+  </div>
+
+  <p id="wishResult" class="wish" aria-live="polite"></p>
+
+</section>
+
+<section>
+
+  <h2>Happy Birthday, Asmaa 🎂</h2>
+
+  <p>اتمني أمنية واطفي الشمعة ❤️</p>
+
+  <div class="cake" role="img" aria-label="تورتة عيد ميلاد بشمعة">
+
+    <div class="candle">
+      <div class="flame" id="flame"></div>
+    </div>
+
+    <div class="cake-top"></div>
+    <div class="cake-bottom"></div>
+
+  </div>
+
+  <button class="btn" id="blowBtn">
+    اطفي الشمعة 🎂
+  </button>
+
+  <p id="birthdayWish" class="gold hidden">
+    كل سنة وإنتِ بخير يا أسماء!
+    أتمنى كل أحلامك تتحقق ❤️
+  </p>
+
+</section>
+
+<section>
+
+  <h2>هدية أخيرة... من محمد 🎁</h2>
+
+  <p>
+    قبل ما تقفلي الصفحة،
+    لسه في حاجة عاوز أقولهالك.
+  </p>
+
+  <div class="gift" id="gift" aria-hidden="true"></div>
+
+  <button class="btn" id="giftBtn">
+    افتحي هديتك الأخيرة ❤️
+  </button>
+
+  <div id="finalMessage" class="card hidden">
+
+    <h2>إلى أسماء، بكل الحب ❤️</h2>
+
+    <p>
+      يمكن ما أقدرش أكون جنبك في يوم ميلادك،
+      ولا أقدملك وردة بإيدي،
+      بس حبيت أعملك حاجة تفضل معاكي
+      وتفكرك إن في شخص في مصر
+      بيتمنى يشوفك مبسوطة دايمًا.
+    </p>
+
+    <p>
+      مش عارف الأيام مخبية لينا إيه،
+      لكن عارف إن معرفتك
+      من أجمل الحاجات اللي حصلتلي.
+    </p>
+
+    <p class="gold">
+      كل سنة وإنتِ أجمل أسماء في الدنيا ❤️
+    </p>
+
+    <p class="gold">
+      Forever Yours, Mohamed 🌹
+    </p>
+
+  </div>
+
+</section>
+
+</div>
+</main>
+
+<footer>
+  Made With Love ❤️
+  <br>
+  For Asmaa, From Mohamed
+</footer>
+
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+
+const song = $("loveSong");
+const musicButton = $("musicToggle");
+
+const START_TIME = 38;
+
+song.volume = 0.65;
+
+// بداية التعارف، بافتراض أن الساعة بتوقيت مصر
+const firstMeeting = new Date("2026-12-11T18:14:00+02:00");
+
+// عداد حكايتنا
+function updateTimer() {
+  const diff = Math.max(0, Date.now() - firstMeeting.getTime());
+
+  $("days").textContent = Math.floor(diff / 86400000);
+  $("hours").textContent = Math.floor(diff / 3600000) % 24;
+  $("minutes").textContent = Math.floor(diff / 60000) % 60;
+  $("seconds").textContent = Math.floor(diff / 1000) % 60;
+}
+
+updateTimer();
+setInterval(updateTimer, 1000);
+
+// انتظار تحميل معلومات الأغنية
+function waitForMetadata() {
+  if (song.readyState >= 1) {
+    return Promise.resolve();
+  }
+
+  return new Promise((resolve, reject) => {
+    function cleanup() {
+      song.removeEventListener("loadedmetadata", loaded);
+      song.removeEventListener("error", failed);
+    }
+
+    function loaded() {
+      cleanup();
+      resolve();
+    }
+
+    function failed() {
+      cleanup();
+      reject(new Error("تعذر تحميل الأغنية"));
+    }
+
+    song.addEventListener("loadedmetadata", loaded);
+    song.addEventListener("error", failed);
+
+    song.load();
+  });
+}
+
+// تشغيل الأغنية من الثانية 38
+async function playSong() {
+  try {
+    await waitForMetadata();
+
+    if (song.duration <= START_TIME) {
+      throw new Error("الأغنية أقصر من 38 ثانية");
+    }
+
+    if (song.currentTime < START_TIME) {
+      song.currentTime = START_TIME;
+    }
+
+    await song.play();
+
+  } catch (error) {
+    musicButton.textContent = "♫ تعذر تشغيل الأغنية";
+    musicButton.setAttribute("aria-pressed", "false");
+    console.error(error);
+  }
+}
+
+// تحديث زرار الموسيقى
+function updateMusicButton() {
+  const playing = !song.paused;
+
+  musicButton.textContent = playing
+    ? "♫ إيقاف الأغنية"
+    : "♫ تشغيل الأغنية";
+
+  musicButton.setAttribute(
+    "aria-pressed",
+    String(playing)
+  );
+}
+
+song.addEventListener("play", updateMusicButton);
+song.addEventListener("pause", updateMusicButton);
+
+// إعادة الأغنية من الثانية 38 بعد انتهائها
+song.addEventListener("ended", async () => {
+  song.currentTime = START_TIME;
+  await playSong();
+});
+
+// فتح المفاجأة وتشغيل الأغنية
+$("startBtn").addEventListener("click", () => {
+  $("story").classList.remove("hidden");
+
+  playSong();
+
+  $("story").scrollIntoView({
+    behavior: "smooth"
+  });
+});
+
+// تشغيل وإيقاف الأغنية يدويًا
+musicButton.addEventListener("click", () => {
+  if (song.paused) {
+    playSong();
+  } else {
+    song.pause();
+  }
+});
+
+// الوردات والأمنيات
+document.querySelectorAll(".rose").forEach(button => {
+  button.addEventListener("click", () => {
+    $("wishResult").textContent = button.dataset.wish;
+    button.style.borderColor = "#e9c48b";
+  });
+});
+
+// تأثيرات الاحتفال
+function celebrate(count) {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    return;
+  }
+
+  const icons = ["❤️", "🌹", "✨"];
+
+  for (let i = 0; i < count; i++) {
+    const particle = document.createElement("span");
+
+    particle.className = "particle";
+    particle.textContent =
+      icons[Math.floor(Math.random() * icons.length)];
+
+    particle.style.left = Math.random() * 100 + "%";
+    particle.style.animationDuration =
+      3 + Math.random() * 4 + "s";
+    particle.style.animationDelay =
+      Math.random() + "s";
+
+    $("effects").appendChild(particle);
+
+    setTimeout(() => {
+      particle.remove();
+    }, 8500);
+  }
+}
+
+// إطفاء الشمعة
+$("blowBtn").addEventListener("click", () => {
+  $("flame").classList.add("hidden");
+  $("birthdayWish").classList.remove("hidden");
+
+  $("blowBtn").textContent = "كل سنة وإنتِ طيبة ❤️";
+
+  celebrate(45);
+});
+
+// فتح الهدية الأخيرة
+$("giftBtn").addEventListener("click", () => {
+  $("gift").classList.add("open");
+  $("finalMessage").classList.remove("hidden");
+  $("giftBtn").classList.add("hidden");
+
+  celebrate(60);
+
+  $("finalMessage").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+});
+</script>
+
+</body>
+</html>
